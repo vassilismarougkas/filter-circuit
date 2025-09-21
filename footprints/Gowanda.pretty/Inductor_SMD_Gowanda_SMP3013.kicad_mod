@@ -1,0 +1,179 @@
+(footprint "Inductor_SMD_Gowanda_SMP3013"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Gowanda SMP3013 series; pads 2.54x1.91 mm; pitch 7.87 mm")
+	(tags "inductor Gowanda SMP3013")
+	(property "Reference" "L?"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(uuid "11f30d87-a793-4cc9-a600-64df5541c1f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SMP3013"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(uuid "e00dc970-30a4-49c3-8c4e-21e7ae2a783e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32e38181-c473-4607-a0fd-3afe6b06bd10")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "466660aa-7d5c-4090-822a-f8f661c1f884")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4 -1.9)
+		(end 4 -1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03689a53-f27f-4842-9de7-73befe93d07d")
+	)
+	(fp_line
+		(start -4 1.9)
+		(end 4 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a03e2d1-58ac-492b-aeb6-1e29d16c171e")
+	)
+	(fp_line
+		(start -5.705 -2.2)
+		(end 5.705 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55020364-eef6-4454-9b78-788ecd412275")
+	)
+	(fp_line
+		(start -5.705 2.2)
+		(end -5.705 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6305f330-5589-4cf6-b94d-1aff013a03bc")
+	)
+	(fp_line
+		(start 5.705 -2.2)
+		(end 5.705 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "df3688de-6fef-4741-903e-f536e880ea8e")
+	)
+	(fp_line
+		(start 5.705 2.2)
+		(end -5.705 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "53e200a8-995c-4bfe-be2a-fda41aacdd4b")
+	)
+	(fp_line
+		(start -4 -1.7)
+		(end 4 -1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c72b3486-fabc-43fc-8769-f797145d38db")
+	)
+	(fp_line
+		(start -4 1.7)
+		(end -4 -1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "334cd505-6439-4aba-8aa8-7ba15d84bea2")
+	)
+	(fp_line
+		(start 4 -1.7)
+		(end 4 1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "81e12334-0468-4bcb-a483-6250e7e4b22d")
+	)
+	(fp_line
+		(start 4 1.7)
+		(end -4 1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3746fdc6-333c-446f-9a5b-fd11a4235504")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7437a11f-f810-44a1-a227-d5681c0e94b2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.935 0 270)
+		(size 2.54 1.91)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fca0945a-c322-4c22-b2f2-6b8fc0a99b62")
+	)
+	(pad "2" smd rect
+		(at 3.935 0 270)
+		(size 2.54 1.91)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "094c9d4c-bd96-4c1b-aae3-2003aa05f62c")
+	)
+	(embedded_fonts no)
+)
