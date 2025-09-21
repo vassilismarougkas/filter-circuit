@@ -1545,7 +1545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Gowanda:Inductor_SMD_Gowanda_SMP3013"
 			(at 92.71 67.31 0)
 			(effects
 				(font
@@ -2019,7 +2019,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Gowanda:Inductor_SMD_Gowanda_SMP3013"
 			(at 105.41 67.31 0)
 			(effects
 				(font
